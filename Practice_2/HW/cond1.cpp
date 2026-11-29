@@ -60,5 +60,6 @@ int main (){
 // if(area>perimeter) cout<<"Arrea is greater "<<area<<" Than perimeter:"<<perimeter;
 // else if (perimeter>area) cout<<"PERIMETER ia greater "<<perimeter<<" Then area:"<<area;
 
+
     
 }
