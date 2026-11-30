@@ -88,4 +88,8 @@ if(n>=18){
 }
 else cout<<"Not eligible:";
 
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 6abeba4395c90faefda7e0c9e5d405b00aecddd3
