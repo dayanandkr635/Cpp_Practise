@@ -95,20 +95,74 @@
 //     return 0;
 // }
 
-// H. Recursive function;
+// // H. Recursive function;
+// #include <iostream>
+// using namespace std;
+
+// int factorial(int n)
+// {
+//     if (n == 0)
+//         return 1;
+
+//     return n * factorial(n - 1);
+// }
+
+// int main()
+// {
+//     cout << factorial(5);
+//     return 0;
+// }
+
+
+// // I.Static variable infunction.
+// #include <iostream>
+// using namespace std;
+
+// void count()
+// {
+//     static int x = 0;
+//     x++;
+//     cout << x << endl;
+// }
+
+// int main()
+// {
+//     count();
+//     count();
+//     count();
+//     return 0;
+// }
+
+// // J. Function Template;
+// #include <iostream>
+// using namespace std;
+
+// template <typename T>
+// T add(T a, T b)
+// {
+//     return a + b;
+// }
+
+// int main()
+// {
+//     cout << add(10, 20) << endl;
+//     cout << add(2.5, 3.5);
+//     return 0;
+// }
+
+// K. Function Pointer
 #include <iostream>
 using namespace std;
 
-int factorial(int n)
+int add(int a, int b)
 {
-    if (n == 0)
-        return 1;
-
-    return n * factorial(n - 1);
+    return a + b;
 }
 
 int main()
 {
-    cout << factorial(5);
+    int (*ptr)(int, int) = add;
+
+    cout << ptr(10, 20);
     return 0;
 }
